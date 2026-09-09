@@ -43,7 +43,7 @@ LOAD(x,y);\
 
 /* Function Signatures */
 int main(int, char **);
-i8 init_hnadle(char *);
+i8 init_handle(char *);
 i8 update_handle();
 void reload_float(char *,f64);
 void reload_int(char *,i64);

@@ -57,7 +57,7 @@ void reload_struct(char * f, void * v,size_t l){
 
 void reload_sym(char * s) {
     if (!handle) {usage();return;}
-    void * addr = dlsym(handle,s); 
+    dlsym(handle,s); 
 }
 int main(int argc, char *argv[]) {
     if (argc != 2) return -1;
